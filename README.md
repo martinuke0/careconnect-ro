@@ -1,40 +1,61 @@
 # CareConnect RO
 
-Practical platform matching families with verified home caregivers and elderly care assistants in Romania.
+Practical, no-BS platform matching Romanian families with verified home caregivers for elderly relatives.
 
-**Problem**: Aging population + emigration of young people = massive shortage of caregivers. Families search on Facebook groups or pay high private rates with no quality control. Official shortage list includes "îngrijitori de bătrâni".
+## The gap (real numbers)
+- ~4.1 million people 65+ (19% of population), growing fast.
+- Only ~5-7% of those with care needs receive formal services.
+- 1.3 million elderly live alone. Millions of children work abroad or in cities.
+- Official shortage occupations include îngrijitori. Families currently use Facebook groups, neighbors, or expensive unregulated agencies.
 
-**Profit**:
-- Commission 15-20% on first month or ongoing
-- Monthly subscription for families (priority matching) 100-200 RON
-- Verification fee from caregivers
+**Geography**: Start in Bucharest + Ilfov, Cluj-Napoca, Timișoara, Iași. Highest density of dual-income families with parents in smaller towns or villages.
 
-**Geography**: Start Bucharest, Cluj, Timisoara, Iasi – cities with high demand from working children of elderly parents. Expand to smaller towns.
+## How we make money
+- 15% commission on the first month of a successful placement (or fixed 200-400 RON success fee).
+- Optional monthly priority matching for families: 149 RON.
+- Caregiver verification fee: 99 RON (covers basic background + ID check).
+- Later: insurance partnerships, training courses.
 
-## Action plan
+Target: 50 placements/month in year 1 = solid profit with low overhead.
 
-### Days 1-7
-1. Interview 5 families currently paying for care and 5 caregivers.
-2. Check legal requirements for care services (not medical, just assistance).
-3. Register company.
+## Action plan — practical steps
 
-### Weeks 2-4
-- Simple profiles: caregiver (experience, languages, availability, price/hour)
-- Family posts need (hours/week, location, specific tasks)
-- Manual matching + WhatsApp intro
-- Basic reviews
+**Week 1**
+1. Talk to 10 families currently hiring caregivers (Facebook groups "îngrijitori bătrâni"). Ask what they hate.
+2. Talk to 10 caregivers. What do they want (fair pay, no middlemen who take 30%, reliable clients)?
+3. Check legal: non-medical assistance is lighter regulated than nursing. Consult a local lawyer for 1 hour.
+4. Register SRL (or PFA if starting solo). Open business bank account.
 
-### First revenue
-- Offer free matching for first 10 families if they leave review
-- Charge caregivers a small listing fee or success fee
-- Partner with local churches, senior centers for referrals
+**Week 2-3**
+- Soft launch: Google Form or this app for intake.
+- Manually match via WhatsApp/phone. Build trust first.
+- Take 10 free matches in exchange for testimonials and reviews.
+- Price: family pays caregiver directly at first (we take success fee after confirmation).
 
-### Scale
-- Add background check partners
-- Insurance optional
-- Mobile-friendly (most users on phone)
+**Month 2**
+- Add simple payments (Stripe or local: Netopia, EuPlatesc).
+- Partner with 2-3 senior centers or churches for referrals.
+- Post in local Facebook groups with real photos and reviews.
 
-Keep ops manual at the beginning. Trust is everything in care. Platform is just the efficient matching layer.
+**Month 3+**
+- Expand to 2 more cities.
+- Add background check partner (or simple police record request).
+- Hire 1 coordinator who does the matching.
 
-## Deploy
-docker-compose up
+Keep the tech simple. The hard part is trust and operations. This repo is the matching layer you can deploy in 10 minutes.
+
+## Tech
+Next.js 14 App Router + Tailwind. Deploy on Vercel in one click. Mock data included so it works immediately.
+
+```bash
+npm install
+npm run dev
+```
+
+Or `docker-compose up`.
+
+## Next features (don't overbuild)
+- Geo search by city/județ
+- Availability calendar
+- In-app messaging
+- Rating system
